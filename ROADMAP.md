@@ -1,8 +1,14 @@
-# Learning Roadmap
+# My Learning Roadmap 🗺️
 
-This is the path I am following as I learn Python and work toward machine learning engineering and business automation.
+A simple checklist of where I am and where I'm headed. I learn in public, so I'll tick things off as I go.
 
-## Python Level 1 — Fundamentals
+```
+🐍  Level 1 — Python basics     ██████████  done
+📊  Level 2 — pandas & charts   ██████████  done
+🚀  What's next                 ██░░░░░░░░  just getting started
+```
+
+## 🐍 Level 1 — Python basics
 
 - [x] Class 1 — Introduction, variables, input, and data types
 - [x] Class 2 — Strings, lists, dictionaries, and conditionals
@@ -12,12 +18,12 @@ This is the path I am following as I learn Python and work toward machine learni
 - [x] Class 6 — Modules, libraries, and classes
 - [x] Practice programs (calculator, Fibonacci, palindrome, primes, and more)
 
-## Python Level 2 — Data with pandas
+## 📊 Level 2 — pandas & charts
 
 - [x] Project 1 — Read an Excel file, add a calculated column, and draw a chart
 - [x] Project 2 — Analyze a sales CSV (totals, groupby, and charts)
 
-## Next steps
+## 🚀 What's next
 
 - [ ] Git and GitHub (this repository is part of that practice)
 - [ ] Data structures and algorithms
@@ -27,12 +33,14 @@ This is the path I am following as I learn Python and work toward machine learni
 - [ ] Machine learning
 - [ ] Deployment
 
-## Parallel interest — business automation
+## 🤖 Automation I want to build
 
-I also want to learn how to build tools for local businesses, including:
+Tools that can help local businesses:
 
 - [ ] Automation workflows (n8n or Make, webhooks, and APIs)
 - [ ] CRM and lead routing
 - [ ] WhatsApp CRM bots
 - [ ] AI voice receptionists
-- [ ] AI search optimization (GEO) so local businesses show up in AI recommendations
+- [ ] AI search optimization (GEO), so local businesses show up in AI recommendations
+
+One step at a time — I'll be back to check more boxes. ✨
