@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Generated local output (charts in this repo are kept)
+count_result.txt
+project_1_updated.xlsx
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
